@@ -1,41 +1,22 @@
+# Face & Smile Detection
 
-Face & Smile Detection using OpenCV
+A Python webcam app that uses OpenCV’s Haar cascade classifiers to detect faces and smiles. Rectangles highlight detections on the live video feed.
 
-A real-time Face and Smile Detection project built using Python and OpenCV.
+## Run locally
 
-Features
+You’ll need Python, a webcam and a desktop environment that can display the video window. Download or clone this repository and open a terminal in the folder containing `face_smile_detection.py`.
 
-- Real-time face detection using webcam
-- Real-time smile detection
-- Face and smile highlighting using rectangles
-- Uses Haar Cascade classifiers
-
-Technologies Used
-
-- Python
-- OpenCV
-- Haar Cascade Classifier
-
-How to Run
-
-1. Install OpenCV
-
-pip install opencv-python
-
-2. Run the project
-
+```bash
+python -m pip install opencv-python
 python face_smile_detection.py
+```
 
-3. Use the webcam
+Allow camera access if prompted. With the video window active, press **Q** to quit.
 
-Allow camera access when prompted.
+## Try it out
 
-Press Q to close the program.
+Compare the results in even light and side lighting. Watch how the boxes change as you turn your head or move farther from the camera.
 
-What I Learned
+## What I learned
 
-Through this project, I learned the basics of Computer Vision, webcam processing, Haar Cascade classifiers, and real-time face and smile detection using OpenCV.
-
-Project
-
-This is a beginner-friendly project created while learning Python and exploring Computer Vision. 🚀
+I learned to process webcam frames, run Haar cascade classifiers and draw detection boxes directly on a live feed.
